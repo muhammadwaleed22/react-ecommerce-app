@@ -1,0 +1,139 @@
+/* ProductList.css */
+
+ body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f6fa;
+} 
+
+/* Main product list container */
+.product-list {
+  display: flex;
+  flex-wrap: wrap; /* allows items to wrap on smaller screens */
+  justify-content: center; /* centers cards horizontally */
+  gap: 25px;
+  padding: 50px;
+}
+
+/* Product card */
+.product-cart {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 280px;
+  padding-bottom: 20px;
+  padding: 30px;
+}
+
+.product-cart:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Product image */
+.product-cart img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+}
+
+/* Product title */
+.product-cart h2 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #2c3e50;
+}
+
+/* Product price */
+.product-cart p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Add to cart button */
+.product-cart button {
+  background-color: #3498db;
+  /* background-color: #252525; */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.product-cart button:hover {
+  background-color: #2980b9;
+}
+/*  */
+.filter-container {
+  text-align: center;
+  margin: 20px auto;
+  width: 80%;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.slider-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.slider {
+  width: 60%;
+  accent-color: #007bff;
+  cursor: pointer;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.product-cart {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.product-cart:hover {
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  transform: translateY(-5px);
+}
+
+.product-cart img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+

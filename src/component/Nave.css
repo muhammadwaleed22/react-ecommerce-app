@@ -1,0 +1,34 @@
+/* Navbar.css */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  /* background-color: #1e90ff;  */
+  background-color: rgb(41, 39, 39);
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav div {
+  display: flex;
+  gap: 20px; /* space between links */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  color: #ffeb3b; /* yellow on hover */
+  transform: scale(1.1);
+}
